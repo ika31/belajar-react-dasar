@@ -5,6 +5,7 @@ import Contact from "./pages/Product/Contact";
 import { Routes, Route } from "react-router-dom";
 import RootLayout from "./pages/RootLayout";
 import Example from "./pages/example";
+import Project from "./pages/project";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -16,6 +17,7 @@ function App() {
           <Route path="/about" element={<About />} />
           <Route path="/Contact" element={<Contact />} />
           <Route path="/example" element={<Example />} />
+          <Route path="/project" element={<Project />} />
           {/* <Route path="/About/:id" element={<About />} /> */}
         </Route>
       </Routes>
